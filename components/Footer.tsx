@@ -2,8 +2,6 @@ import Link from "next/link";
 import Logo from "./Logo";
 import { getDict, type Locale } from "@/lib/i18n";
 import FooterTop from "./FooterTop";
-import { priceStrings } from "@/lib/pricing";
-import { CSV_FILENAME } from "@/lib/priceCsv";
 
 export default function Footer({ locale }: { locale: Locale }) {
   const t = getDict(locale);
@@ -12,7 +10,6 @@ export default function Footer({ locale }: { locale: Locale }) {
     <footer id="contact">
       <div className="wrap">
         <FooterTop
-          locale={locale}
           links={[
             { href: `/${locale}/graficki-dizajn`, label: t.services.graphic.title },
             { href: `/${locale}/izrada-web-stranica`, label: t.services.web.title },
@@ -52,9 +49,6 @@ export default function Footer({ locale }: { locale: Locale }) {
         <div className="footer-legal">
           <Link href={`/${locale}/privatnost`}>{t.footer.privacy}</Link>
           <Link href={`/${locale}/uvjeti-koristenja`}>{t.footer.terms}</Link>
-          <a href={`/cjenici/${CSV_FILENAME}`} download={CSV_FILENAME}>
-            {priceStrings[locale].csvLabel}
-          </a>
           {locale === "de" && <Link href={`/${locale}/impressum`}>Impressum</Link>}
         </div>
       </div>
