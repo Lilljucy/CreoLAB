@@ -34,6 +34,10 @@ export async function POST(req: Request) {
     phone || "—",
   )}<br><b>Usluga:</b> ${esc(service)}<br><b>Jezik stranice:</b> ${esc(locale)}</p><p>${esc(message).replace(/\n/g, "<br>")}</p>`;
 
+  // jedinstven naslov po upitu — Gmail inače slaže mailove istog naslova u jedan razgovor
+  const stamp = new Intl.DateTimeFormat("hr-HR", { timeZone: "Europe/Zagreb", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }).format(new Date());
+  const ref = crypto.randomUUID().slice(0, 6);
+
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
@@ -41,7 +45,7 @@ export async function POST(req: Request) {
       from: process.env.INQUIRY_FROM || "CreoLab web <onboarding@resend.dev>",
       to: [INQUIRY_TO],
       reply_to: email,
-      subject: `Novi upit s weba: ${name}`,
+      subject: `Novi upit s weba: ${name} (${stamp}) #${ref}`,
       html,
     }),
   });
