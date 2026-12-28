@@ -104,7 +104,7 @@ export default async function GrafickiDizajnPage({
           <h1 style={{ marginTop: 14 }}>{s.h1}</h1>
           <p className="lede">{s.lede}</p>
           <div className="btn-row">
-            <a className="btn btn-solid" href="mailto:iva.creolab@gmail.com">
+            <a className="btn btn-solid" href="#upit">
               {s.cta}
             </a>
           </div>

@@ -31,7 +31,7 @@ const PRIVACY: Record<Locale, PrivacyContent> = {
       {
         heading: "2. Koje podatke prikupljamo",
         paragraphs: [
-          "Ova stranica ne sadrži kontaktni formular. Osobne podatke (ime, email adresu, broj telefona) prikupljamo isključivo kada nam ih sami dobrovoljno pošaljete — putem emaila, telefonskog poziva ili WhatsApp poruke — radi dogovora oko suradnje ili odgovora na vaš upit. Te podatke ne dijelimo s trećim stranama i koristimo ih isključivo u svrhu komunikacije s vama.",
+          "Osobne podatke (ime, email adresu, broj telefona, sadržaj poruke) prikupljamo isključivo kada nam ih sami dobrovoljno pošaljete — putem kontaktnog obrasca „Pošaljite upit”, emaila, telefonskog poziva ili WhatsApp poruke — radi dogovora oko suradnje ili odgovora na vaš upit. Podaci iz obrasca prosljeđuju se na našu email adresu putem pružatelja usluge slanja emaila Resend (Resend, Inc.), koji ih obrađuje isključivo kao naš izvršitelj obrade. Te podatke ne dijelimo s drugim trećim stranama i koristimo ih isključivo u svrhu komunikacije s vama.",
         ],
       },
       {
@@ -95,7 +95,7 @@ const PRIVACY: Record<Locale, PrivacyContent> = {
       {
         heading: "2. What Data We Collect",
         paragraphs: [
-          "This website does not have a contact form. We only collect personal data (name, email address, phone number) when you voluntarily send it to us — by email, phone call, or WhatsApp message — to discuss a potential project or respond to your enquiry. We do not share this data with third parties and use it solely to communicate with you.",
+          "We only collect personal data (name, email address, phone number, message content) when you voluntarily send it to us — via the “Send an enquiry” contact form, email, phone call, or WhatsApp message — to discuss a potential project or respond to your enquiry. Form data is forwarded to our email inbox via the email delivery provider Resend (Resend, Inc.), which processes it solely on our behalf. We do not share this data with any other third parties and use it solely to communicate with you.",
         ],
       },
       {
@@ -159,7 +159,7 @@ const PRIVACY: Record<Locale, PrivacyContent> = {
       {
         heading: "2. Welche Daten wir erheben",
         paragraphs: [
-          "Diese Website verfügt über kein Kontaktformular. Wir erheben personenbezogene Daten (Name, E-Mail-Adresse, Telefonnummer) ausschließlich dann, wenn Sie uns diese freiwillig übermitteln — per E-Mail, Telefonanruf oder WhatsApp-Nachricht —, um ein mögliches Projekt zu besprechen oder Ihre Anfrage zu beantworten. Wir geben diese Daten nicht an Dritte weiter und nutzen sie ausschließlich zur Kommunikation mit Ihnen.",
+          "Wir erheben personenbezogene Daten (Name, E-Mail-Adresse, Telefonnummer, Nachrichteninhalt) ausschließlich dann, wenn Sie uns diese freiwillig übermitteln — über das Kontaktformular „Anfrage senden“, per E-Mail, Telefonanruf oder WhatsApp-Nachricht —, um ein mögliches Projekt zu besprechen oder Ihre Anfrage zu beantworten. Die Formulardaten werden über den E-Mail-Dienstleister Resend (Resend, Inc.) an unser Postfach weitergeleitet, der sie ausschließlich in unserem Auftrag verarbeitet. Wir geben diese Daten nicht an weitere Dritte weiter und nutzen sie ausschließlich zur Kommunikation mit Ihnen.",
         ],
       },
       {

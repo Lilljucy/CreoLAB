@@ -1,3 +1,4 @@
+import InquiryForm from "./InquiryForm";
 import { getDict, type Locale } from "@/lib/i18n";
 
 export default function ContactBand({
@@ -22,32 +23,7 @@ export default function ContactBand({
             </span>
             <h2 style={{ marginTop: 10 }}>{heading}</h2>
             <p className="lede">{lede}</p>
-            <div className="contact-people">
-              <div className="person-card">
-                <div className="role">{t.contact.roleGraphic}</div>
-                <div className="name">Iva</div>
-                <div className="btn-row">
-                  <a className="btn btn-solid" href="mailto:iva.creolab@gmail.com">
-                    {t.contact.email}
-                  </a>
-                  <a className="btn btn-outline-light" href="tel:+385919798969">
-                    {t.contact.call}
-                  </a>
-                </div>
-              </div>
-              <div className="person-card">
-                <div className="role">{t.contact.roleWeb}</div>
-                <div className="name">Luka</div>
-                <div className="btn-row">
-                  <a className="btn btn-solid" href="mailto:lukamaric97@gmail.com">
-                    {t.contact.email}
-                  </a>
-                  <a className="btn btn-outline-light" href="tel:+385992022031">
-                    {t.contact.call}
-                  </a>
-                </div>
-              </div>
-            </div>
+            <InquiryForm locale={locale} />
             <div className="contact-extra">
               <div className="contact-extra-left">
                 <a
